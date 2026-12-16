@@ -26,4 +26,4 @@
 
 Менеджер решает, что предложить покупателю, и подтверждает сохранение черновика в CRM.
 
-[Посмотреть расчёт и разбор работы приложения →](https://github.com/ElenaMorozyuk/ElenaMorozyuk/blob/main/tihiy-svet.md)
+[Исходный код и инструкция по запуску](https://github.com/ElenaMorozyuk/tihiy-svet) · [Разбор заявки](https://github.com/ElenaMorozyuk/ElenaMorozyuk/blob/main/tihiy-svet.md)
